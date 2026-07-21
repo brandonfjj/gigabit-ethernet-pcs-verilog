@@ -1,0 +1,10 @@
+# Simulación
+*.vcd
+a.out
+compilacion.out
+*.out
+
+# Editor / SO
+.vscode/
+*.swp
+.DS_Store

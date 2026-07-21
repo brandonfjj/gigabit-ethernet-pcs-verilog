@@ -1,0 +1,74 @@
+[*]
+[*] GTKWave Analyzer v3.3.104 (w)1999-2020 BSI
+[*] Fri Dec  5 03:19:43 2025
+[*]
+[dumpfile] "/home/brandonfj/repos/2S_2025_G5/PCS/pcs_resultados.vcd"
+[dumpfile_mtime] "Fri Dec  5 03:00:54 2025"
+[dumpfile_size] 19274
+[savefile] "/home/brandonfj/repos/2S_2025_G5/PCS/ONDAS_GTKWAVE.gtkw"
+[timestart] 0
+[size] 1908 1107
+[pos] -381 -186
+*-5.877744 167 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] testbench.
+[treeopen] testbench.dut.
+[treeopen] testbench.dut.u_receptor.
+[treeopen] testbench.dut.u_transmisor.u_transmisor_code_group.
+[sst_width] 214
+[signals_width] 221
+[sst_expanded] 1
+[sst_vpaned_height] 330
+@200
+-TRANSMISOR
+@28
+testbench.dut.u_transmisor.GTX_CLK
+@22
+[color] 1
+testbench.dut.u_transmisor.TXD[7:0]
+@28
+testbench.dut.u_transmisor.TX_EN
+testbench.dut.u_transmisor.TX_OSET_INDICATE
+testbench.dut.u_transmisor.power_on
+testbench.dut.u_transmisor.transmitting
+testbench.dut.u_transmisor.tx_even
+@22
+testbench.dut.u_transmisor.tx_o_set[7:0]
+[color] 3
+testbench.dut.u_transmisor.u_transmisor_code_group.tx_code_group[9:0]
+@200
+-
+-
+-SINCRONIZADOR
+@28
+testbench.dut.u_sincronizador.clk
+testbench.dut.u_sincronizador.cgbad
+testbench.dut.u_sincronizador.cggood
+@23
+[color] 3
+testbench.dut.u_sincronizador.code_group[9:0]
+@22
+[color] 6
+testbench.dut.u_sincronizador.sudi[10:0]
+@28
+testbench.dut.u_sincronizador.phase_even
+testbench.dut.u_sincronizador.is_valid
+@22
+testbench.dut.u_sincronizador.code_group[9:0]
+@200
+-
+-
+-RECEPTOR
+@28
+testbench.dut.u_receptor.clk
+@22
+[color] 6
+testbench.dut.u_receptor.sudi[10:0]
+testbench.dut.u_receptor.code_group[9:0]
+testbench.dut.u_receptor.code[9:0]
+testbench.dut.u_receptor.rxd[7:0]
+[color] 3
+testbench.dut.u_receptor.prev_code1[9:0]
+[color] 1
+testbench.dut.u_receptor.decoded_byte[7:0]
+[pattern_trace] 1
+[pattern_trace] 0
